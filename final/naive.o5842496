@@ -1,0 +1,6 @@
+Host memory allocation done: 0.000031 s
+Initializations done: 0.951953 s
+ART Iteration done with 30976 steps: 0.840632 s
+Gradient Descent done with 5 iterations: 0.000668 s
+Exit Condition Met, Iteration 270 Error: 0.000000
+Reconstruction done: 226.906662 s

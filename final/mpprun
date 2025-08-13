@@ -1,0 +1,4 @@
+#! /usr/bin/bash
+# PBS -o ~/code/mpplabs/final/jobs/
+# PBS -e ~/code/mpplabs/final/jobs/
+qsub -q instructional -l ncpus=1,ngpus=1,host=gpu011 $(realpath "$1")

@@ -1,0 +1,161 @@
+Image size: 180
+Max angle: 180
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000041 s
+Generating A Matrix
+A Matrix Allocated
+Time to generate A matrix: 1.883639 s
+Creating projections
+Setting Projection Order
+Initializations done: 3.606979 s
+Allocating Device Memory
+Device allocation done: 0.170901 s
+transfering to device
+Device transfer done: 0.338972 s
+CUDA IMPLEMENTATION
+ART Iteration done with 65160 steps: 1.841727 s
+Gradient Descent done with 5 iterations: 0.000208 s
+Exit Condition Met, Iteration 88 
+Reconstruction done: 160.624878 s
+
+Image size: 180
+Max angle: 150
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000055 s
+Generating A Matrix
+A Matrix Allocated
+Time to generate A matrix: 1.508546 s
+Creating projections
+Setting Projection Order
+Initializations done: 2.945583 s
+Allocating Device Memory
+Device allocation done: 0.173620 s
+transfering to device
+Device transfer done: 0.281827 s
+CUDA IMPLEMENTATION
+ART Iteration done with 54360 steps: 1.546340 s
+Gradient Descent done with 5 iterations: 0.000211 s
+Exit Condition Met, Iteration 86 
+Reconstruction done: 131.345612 s
+
+Image size: 180
+Max angle: 120
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000059 s
+Generating A Matrix
+A Matrix Allocated
+Time to generate A matrix: 1.170732 s
+Creating projections
+Setting Projection Order
+Initializations done: 2.322174 s
+Allocating Device Memory
+Device allocation done: 0.161841 s
+transfering to device
+Device transfer done: 0.225510 s
+CUDA IMPLEMENTATION
+ART Iteration done with 43560 steps: 1.242297 s
+Gradient Descent done with 5 iterations: 0.000209 s
+Reconstruction done: 121.989555 s
+
+Image size: 180
+Max angle: 90
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000055 s
+Generating A Matrix
+A Matrix Allocated
+Time to generate A matrix: 0.918696 s
+Creating projections
+Setting Projection Order
+Initializations done: 1.784942 s
+Allocating Device Memory
+Device allocation done: 0.170048 s
+transfering to device
+Device transfer done: 0.170001 s
+CUDA IMPLEMENTATION
+ART Iteration done with 32760 steps: 0.946114 s
+Gradient Descent done with 5 iterations: 0.000207 s
+Reconstruction done: 91.856049 s
+
+Image size: 180
+Max angle: 180
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000056 s
+Generating A Matrix
+A Matrix Allocated
+Time to generate A matrix: 1.886154 s
+Creating projections
+Setting Projection Order
+Initializations done: 3.609599 s
+Allocating Device Memory
+Device allocation done: 0.143147 s
+transfering to device
+Device transfer done: 0.338534 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 65160 steps for 1 iteration: 3.520431 s
+Gradient Descent done with 5 iterations: 0.001299 s
+Exit Condition Met, Iteration 87 Error: 0.000000
+Reconstruction done: 307.325714 s
+
+Image size: 180
+Max angle: 150
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000055 s
+Generating A Matrix
+Time to generate A matrix: 1.510433 s
+Creating projections
+Setting Projection Order
+Initializations done: 2.947606 s
+Allocating Device Memory
+Device allocation done: 0.163105 s
+transfering to device
+Device transfer done: 0.281909 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 54360 steps for 1 iteration: 2.953652 s
+Gradient Descent done with 5 iterations: 0.001313 s
+Exit Condition Met, Iteration 86 Error: 0.000000
+Reconstruction done: 254.888931 s
+
+Image size: 180
+Max angle: 120
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000055 s
+Generating A Matrix
+Time to generate A matrix: 1.172038 s
+Creating projections
+Setting Projection Order
+Initializations done: 2.323415 s
+Allocating Device Memory
+Device allocation done: 0.161754 s
+transfering to device
+Device transfer done: 0.224834 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 43560 steps for 1 iteration: 2.341415 s
+Gradient Descent done with 5 iterations: 0.001299 s
+Reconstruction done: 234.730011 s
+
+Image size: 180
+Max angle: 90
+Max iterations: 100
+Allocating
+Host memory allocation done: 0.000054 s
+Generating A Matrix
+Time to generate A matrix: 0.918220 s
+Creating projections
+Setting Projection Order
+Initializations done: 1.784617 s
+Allocating Device Memory
+Device allocation done: 0.162165 s
+transfering to device
+Device transfer done: 0.170198 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 32760 steps for 1 iteration: 1.771823 s
+Gradient Descent done with 5 iterations: 0.001298 s
+Reconstruction done: 177.451981 s
+

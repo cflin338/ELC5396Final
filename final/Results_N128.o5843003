@@ -1,0 +1,82 @@
+Image size: 128
+Max angle: 180
+Max iterations: 100
+Host memory allocation done: 0.000029 s
+Initializations done: 1.442416 s
+CUDA IMPLEMENTATION
+ART Iteration done with 46336 steps: 1.309538 s
+Gradient Descent done with 5 iterations: 0.000224 s
+Reconstruction done: 128.238190 s
+
+Image size: 128
+Max angle: 150
+Max iterations: 100
+Host memory allocation done: 0.000038 s
+Initializations done: 1.184813 s
+CUDA IMPLEMENTATION
+ART Iteration done with 38656 steps: 1.106871 s
+Gradient Descent done with 5 iterations: 0.000202 s
+Exit Condition Met, Iteration 71 
+Reconstruction done: 76.688446 s
+
+Image size: 128
+Max angle: 120
+Max iterations: 100
+Host memory allocation done: 0.000041 s
+Initializations done: 0.934944 s
+CUDA IMPLEMENTATION
+ART Iteration done with 30976 steps: 0.889825 s
+Gradient Descent done with 5 iterations: 0.000204 s
+Reconstruction done: 85.983398 s
+
+Image size: 128
+Max angle: 90
+Max iterations: 100
+Host memory allocation done: 0.000048 s
+Initializations done: 0.714875 s
+CUDA IMPLEMENTATION
+ART Iteration done with 23296 steps: 0.676047 s
+Gradient Descent done with 5 iterations: 0.000204 s
+Reconstruction done: 64.548531 s
+
+Image size: 128
+Max angle: 180
+Max iterations: 100
+Host memory allocation done: 0.000038 s
+Initializations done: 1.443657 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 46336 steps for 1 iteration: 1.265272 s
+Gradient Descent done with 5 iterations: 0.000666 s
+Reconstruction done: 126.984894 s
+
+Image size: 128
+Max angle: 150
+Max iterations: 100
+Host memory allocation done: 0.000039 s
+Initializations done: 1.183019 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 38656 steps for 1 iteration: 1.061394 s
+Gradient Descent done with 5 iterations: 0.000659 s
+Exit Condition Met, Iteration 70 Error: 0.000000
+Reconstruction done: 74.713631 s
+
+Image size: 128
+Max angle: 120
+Max iterations: 100
+Host memory allocation done: 0.000042 s
+Initializations done: 0.934907 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 30976 steps for 1 iteration: 0.841110 s
+Gradient Descent done with 5 iterations: 0.000660 s
+Reconstruction done: 84.439613 s
+
+Image size: 128
+Max angle: 90
+Max iterations: 100
+Host memory allocation done: 0.000055 s
+Initializations done: 0.716940 s
+NAIVE IMPLEMENTATION
+ART Iteration done with 23296 steps for 1 iteration: 0.636324 s
+Gradient Descent done with 5 iterations: 0.000657 s
+Reconstruction done: 63.840176 s
+

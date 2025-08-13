@@ -1,0 +1,32 @@
+Image size: 128
+Max angle: 180
+Max iterations: 100
+Host memory allocation done: 0.000032 s
+Initializations done: 1.448173 s
+ART Iteration done with 46336 steps: 1.272111 s
+Gradient Descent done with 5 iterations: 0.000243 s
+Reconstruction done: 124.388420 s
+Image size: 128
+Max angle: 150
+Max iterations: 100
+Host memory allocation done: 0.000039 s
+Initializations done: 1.186414 s
+ART Iteration done with 38656 steps: 1.074131 s
+Gradient Descent done with 5 iterations: 0.000217 s
+Reconstruction done: 104.365356 s
+Image size: 128
+Max angle: 120
+Max iterations: 100
+Host memory allocation done: 0.000043 s
+Initializations done: 0.937352 s
+ART Iteration done with 30976 steps: 0.858697 s
+Gradient Descent done with 5 iterations: 0.000218 s
+Reconstruction done: 83.144218 s
+Image size: 128
+Max angle: 90
+Max iterations: 100
+Host memory allocation done: 0.000051 s
+Initializations done: 0.717763 s
+ART Iteration done with 23296 steps: 0.657762 s
+Gradient Descent done with 5 iterations: 0.000219 s
+Reconstruction done: 62.750767 s
